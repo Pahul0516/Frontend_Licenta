@@ -1,0 +1,7 @@
+{
+  "name": "FrontendLicenta",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
